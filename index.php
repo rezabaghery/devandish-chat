@@ -765,6 +765,8 @@ if (isset($_GET['fetch'])) {
             });
     }
 
+
+
     fetchMessages();
     setInterval(fetchMessages, 2000);
 </script>
