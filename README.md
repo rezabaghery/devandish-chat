@@ -65,4 +65,4 @@
 
 1. ریپازیتوری را کلون کنید یا فایل `index.php` را دانلود کنید:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/devandish-chat.git](https://github.com/YOUR_USERNAME/devandish-chat.git)
+   git clone [git remote add origin https://github.com/rezabaghery/devandish-chat.git](git remote add origin https://github.com/rezabaghery/devandish-chat.git)
